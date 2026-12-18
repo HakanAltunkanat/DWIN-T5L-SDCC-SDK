@@ -1,0 +1,12 @@
+# SDCC compiler/linker output and simulator fixtures
+/sdcc/build/
+/main.asm
+/main.ihx
+/main.lk
+/main.lst
+/main.map
+/main.mem
+/main.rel
+/main.rst
+/main.sym
+/backups/
